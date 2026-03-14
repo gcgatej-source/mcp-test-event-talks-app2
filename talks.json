@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript",
+    "speakers": ["Jane Doe"],
+    "category": ["JavaScript", "Web Development", "Future"],
+    "duration": 60,
+    "description": "A deep dive into the next features of JavaScript and how they will shape the future of web development."
+  },
+  {
+    "title": "CSS Grids and Flexbox: A Love Story",
+    "speakers": ["John Smith"],
+    "category": ["CSS", "Web Development", "Design"],
+    "duration": 60,
+    "description": "Learn how to create complex and responsive layouts with ease using CSS Grids and Flexbox."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["Peter Jones", "Mary Johnson"],
+    "category": ["Node.js", "API", "Backend"],
+    "duration": 60,
+    "description": "An in-depth look at the best practices for building scalable and maintainable APIs with Node.js."
+  },
+  {
+    "title": "The Power of Serverless",
+    "speakers": ["Susan Williams"],
+    "category": ["Serverless", "Cloud", "Architecture"],
+    "duration": 60,
+    "description": "Discover the benefits of serverless architecture and how to leverage it to build cost-effective and scalable applications."
+  },
+  {
+    "title": "Frontend Frameworks in 2026",
+    "speakers": ["David Brown"],
+    "category": ["JavaScript", "Web Development", "Frameworks"],
+    "duration": 60,
+    "description": "A comparative analysis of the most popular frontend frameworks in 2026 and which one you should choose for your next project."
+  },
+  {
+    "title": "Web Security: A Developer's Guide",
+    "speakers": ["Michael Miller", "William Davis"],
+    "category": ["Security", "Web Development", "Best Practices"],
+    "duration": 60,
+    "description": "Learn how to secure your web applications from common vulnerabilities and attacks."
+  }
+]
